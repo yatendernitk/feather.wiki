@@ -45,9 +45,8 @@ Request Body
 
 Request body 
 { 
-  "radius": 50, 
   "source": {"lat": 27.8974, "long": 78.088}, 
   "destination": {"lat": 28.4070, "long": 77.8498} 
 } 
 
-  
+# try changing the lat, long values you will get the respective response about code.  
